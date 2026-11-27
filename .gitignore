@@ -1,0 +1,9 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Editor settings
+.vscode/
+
+# Created when you run exercise 34
+birthdays.json
